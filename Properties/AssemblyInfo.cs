@@ -11,7 +11,7 @@ using System.Security;
 [assembly: AssemblyConfiguration( "" )]
 [assembly: AssemblyCompany( "Özer DURMAZ" )]
 [assembly: AssemblyProduct( "CVioWebServis" )]
-[assembly: AssemblyCopyright( "Copyright 2012-2024 © Özer DURMAZ" )]
+[assembly: AssemblyCopyright( "Copyright 2012-2026 © Özer DURMAZ" )]
 [assembly: AssemblyTrademark( "" )]
 [assembly: AssemblyCulture( "" )]
 
@@ -32,7 +32,7 @@ using System.Security;
 //
 // You can specify all the values or you can default the Revision and Build Numbers 
 // by using the '*' as shown below:
-[assembly: AssemblyVersion("1.1.0.35")]
-[assembly: AssemblyFileVersion("1.1.0.35")]
+[assembly: AssemblyVersion("1.1.0.36")]
+[assembly: AssemblyFileVersion("1.1.0.36")]
 
 [assembly: SecurityCritical] [assembly: AllowPartiallyTrustedCallers] [assembly: SecurityRules(SecurityRuleSet.Level1, SkipVerificationInFullTrust = true)]

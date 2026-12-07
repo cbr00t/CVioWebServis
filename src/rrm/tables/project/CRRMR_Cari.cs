@@ -11,6 +11,9 @@ namespace CVioWebServis {
         [XmlElement( "kayittipi" )]
         public string KayitTipi { get; set; }
 
+        [XmlElement("unvan")]
+        public string Unvan { get; set; }
+
         [XmlElement( "unvan1" )]
         public string Unvan1 { get; set; }
 
